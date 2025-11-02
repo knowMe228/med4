@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest package="com.example.mediaplayerapp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Использование only res/raw, runtime permissions не требуются.
+         Указаны min/target SDK как пример; обычно задаются в build.gradle -->
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true">
+        <activity android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
